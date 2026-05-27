@@ -213,7 +213,7 @@ Socket.Kill is operated by **Dexomus Viliana** (EVE in-game) / @ScottishDex on G
 
 - **Website:** [https://socketkill.com](https://socketkill.com)
 - **GitHub Sponsors:** [Support Socket.Kill](https://github.com/sponsors/ScotDex)
-- **Bug reports & schema feedback:** open an issue on the [Socket.Kill GitHub repository](https://github.com/ScotDex/socketkill-frontend)
+- **Bug reports & schema feedback:** open an issue on the [Socket.Kill GitHub repository](https://github.com/ScotDex/socketkill-v2)
 
 Keeping in mind this is a test whether the concept is sustainable or useful to the community, if its not useful or interesting please let me know.
 
