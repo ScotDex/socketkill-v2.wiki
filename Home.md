@@ -26,7 +26,7 @@ stores so the header and feed stay in sync without prop-drilling.
 
 ## Pages
 
-- **[Web-Socket](Web-Socket)** — the live stream connection: events,
+- [**[Web-Socket](Web-Socket)**](https://github.com/ScotDex/socketkill-v2/wiki/Web%E2%80%90Socket) — the live stream connection: events,
   payload shape, reconnect behaviour
 - _(more as they're added)_
 
