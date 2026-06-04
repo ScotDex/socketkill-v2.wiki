@@ -1,4 +1,4 @@
-# Socket.Kill Public Stream
+# Socket.Kill Public Stream - Offline
 
 Real-time EVE Online killmail stream via WebSocket. Free, public, no API key required.
 
