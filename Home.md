@@ -15,7 +15,6 @@ had been running alongside the backend caching images to improve performance fur
 alongside client side rules on the edge to further cache killmails and data. Data is ran through multiple caching
 layers and filters to allow for data manipulation and presentation.
 
-Numerous aspects of the front end were AI assisted mainly because I hate doing front end coding.
 
 ## Stack
 
