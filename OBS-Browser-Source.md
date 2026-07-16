@@ -6,7 +6,6 @@
 <hr>
 <h2>Quick start</h2>
 <ol>
-Visual Example
 <img width="432" height="121" alt="image" src="https://github.com/user-attachments/assets/33ea8e29-11e8-4a7d-924a-fda59048abcc" />
 
 <li>Find your character ID (see below).</li>
