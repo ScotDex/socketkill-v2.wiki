@@ -6,7 +6,7 @@
 <hr>
 <h2>Quick start</h2>
 <ol>
-<img width="432" height="121" alt="image" src="https://github.com/user-attachments/assets/33ea8e29-11e8-4a7d-924a-fda59048abcc" />
+
 
 <li>Find your character ID (see below).</li>
 <li>Build your overlay URL:
@@ -16,6 +16,8 @@
 <li>Position it on your scene. Done — kills and losses appear live.</li>
 </ol>
 <hr>
+<h2>How does it look on screen?</h2>
+<img width="432" height="121" alt="image" src="https://github.com/user-attachments/assets/33ea8e29-11e8-4a7d-924a-fda59048abcc" />
 <h2>Finding your character ID</h2>
 <p>The Ticker needs your numeric character ID, not your character name.</p>
 <p>The easiest way to find it:</p>
